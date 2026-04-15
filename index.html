@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PigeonCoin (PGC)</title>
+<style>
+:root{--bg:#0b1220;--card:#121a2b;--accent:#f59e0b;--text:#e5e7eb;--muted:#9ca3af}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial;background:linear-gradient(180deg,#0b1220,#0f172a);color:var(--text)}
+header{position:sticky;top:0;background:rgba(11,18,32,.8);backdrop-filter:blur(10px);padding:16px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1f2937}
+.brand{font-weight:800;font-size:20px}
+.nav{display:flex;gap:16px;align-items:center}
+.btn{display:inline-block;padding:12px 22px;background:var(--accent);color:#000;border-radius:10px;text-decoration:none;font-weight:700}
+.section{padding:80px 20px;max-width:1100px;margin:auto}
+.hero{display:grid;grid-template-columns:1fr;gap:20px;text-align:center}
+.hero h1{font-size:44px;margin:0}
+.hero p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);padding:24px;border-radius:16px;border:1px solid #1f2937}
+.card h3{margin-top:0}
+footer{text-align:center;padding:40px;color:var(--muted)}
+select{padding:8px;border-radius:8px;background:#0b1220;color:#fff;border:1px solid #374151}
+.badge{display:inline-block;padding:6px 10px;border:1px solid #374151;border-radius:999px;color:#cbd5e1;margin:6px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="brand">🐦 PigeonCoin</div>
+<div class="nav">
+<select onchange="changeLang(this.value)">
+<option value="en">EN</option>
+<option value="tr">TR</option>
+</select>
+<a class="btn" href="https://app.uniswap.org/#/swap?outputCurrency=0xa84415b70b811383fd59d900f3b76e2a4dd3e87e" target="_blank" id="buyTop">Buy</a>
+</div>
+</header>
+
+<section class="section hero">
+<h1 id="title">Fly Beyond Limits</h1>
+<p id="subtitle">A next-generation meme coin combining Web3 technology with real-world impact.</p>
+<div>
+<span class="badge">ERC-20</span>
+<span class="badge">100B Supply</span>
+<span class="badge">Community Driven</span>
+</div>
+<a class="btn" href="https://app.uniswap.org/#/swap?outputCurrency=0xa84415b70b811383fd59d900f3b76e2a4dd3e87e" target="_blank" id="buyMain">Buy on Uniswap</a>
+</section>
+
+<section class="section">
+<h2 id="wpTitle">📄 Whitepaper</h2>
+<div class="card" id="wpText">
+<h3>Introduction</h3>
+<p>PigeonCoin is designed as a hybrid meme and utility token, aiming to bridge entertainment with tangible social impact.</p>
+<h3>Problem</h3>
+<p>Most meme coins lack sustainability, utility, and long-term vision.</p>
+<h3>Solution</h3>
+<p>PigeonCoin introduces a dual model: community-driven growth + social funding mechanisms.</p>
+<h3>Technology</h3>
+<ul>
+<li>Ethereum ERC-20 standard</li>
+<li>Secure smart contracts</li>
+<li>Scalable ecosystem integration</li>
+</ul>
+<h3>Use Cases</h3>
+<ul>
+<li>NFT ecosystem</li>
+<li>DAO governance (future)</li>
+<li>Charity funding pools</li>
+</ul>
+<h3>Vision</h3>
+<p>To become the leading social-impact meme coin globally.</p>
+</div>
+</section>
+
+<section class="section grid">
+<div class="card">
+<h3>📊 Tokenomics</h3>
+<p id="tokenText">Total Supply: 100B PGC<br>40% Community<br>25% Liquidity<br>20% Dev<br>15% Marketing</p>
+</div>
+<div class="card">
+<h3>📈 Roadmap</h3>
+<p id="roadmapText">Phase 1: Launch<br>Phase 2: Uniswap<br>Phase 3: Growth<br>Phase 4: NFT<br>Phase 5: Global</p>
+</div>
+<div class="card">
+<h3>🔐 Contract</h3>
+<p>0xa84415b70b811383fd59d900f3b76e2a4dd3e87e</p>
+<a class="btn" href="https://etherscan.io/token/0xa84415b70b811383fd59d900f3b76e2a4dd3e87e" target="_blank">View</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 PigeonCoin • Built on Ethereum</p>
+</footer>
+
+<script>
+function changeLang(lang){
+if(lang==='tr'){
+document.getElementById('title').innerText='Sınırların Ötesine Uç';
+document.getElementById('subtitle').innerText='Web3 teknolojisini sosyal fayda ile birleştiren yeni nesil meme coin';
+document.getElementById('buyTop').innerText='Satın Al';
+document.getElementById('buyMain').innerText='Uniswap\'tan Satın Al';
+document.getElementById('wpTitle').innerText='📄 Whitepaper';
+document.getElementById('wpText').innerHTML=`<h3>Giriş</h3><p>PigeonCoin, eğlence ile gerçek dünya faydasını birleştiren hibrit bir projedir.</p>
+<h3>Problem</h3><p>Meme coinler sürdürülebilir değildir.</p>
+<h3>Çözüm</h3><p>Topluluk + sosyal fon sistemi.</p>
+<h3>Teknoloji</h3><ul><li>ERC-20</li><li>Güvenli kontrat</li></ul>
+<h3>Kullanım</h3><ul><li>NFT</li><li>DAO</li><li>Bağış</li></ul>
+<h3>Vizyon</h3><p>Dünyanın en güçlü sosyal meme coin’i olmak.</p>`;
+document.getElementById('tokenText').innerHTML='Toplam Arz: 100B<br>%40 Topluluk<br>%25 Likidite<br>%20 Geliştirme<br>%15 Pazarlama';
+document.getElementById('roadmapText').innerHTML='Faz1: Launch<br>Faz2: Uniswap<br>Faz3: Büyüme<br>Faz4: NFT<br>Faz5: Global';
+}else{
+document.getElementById('title').innerText='Fly Beyond Limits';
+document.getElementById('subtitle').innerText='A next-generation meme coin combining Web3 technology with real-world impact.';
+document.getElementById('buyTop').innerText='Buy';
+document.getElementById('buyMain').innerText='Buy on Uniswap';
+}
+}
+</script>
+
+</body>
+</html>
